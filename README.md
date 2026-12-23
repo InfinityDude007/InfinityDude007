@@ -14,47 +14,68 @@ MEng Computer Science and Software Engineering Student @ the University of Birmi
 <details>
   <summary><b>Tech Stack & Software I'm familiar with</b></summary>
   <br>
-  <div align="center">
-    <a target="_blank"><img src="https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=node.js&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat&logo=javascript&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat&logo=css3&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat&logo=html5&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Haskell-5e5086?style=flat&logo=haskell&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/React-%2320232a.svg?style=flat&logo=react&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/-Pydantic-E92063?style=flat&logo=pydantic&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/NLTK-%230072C6.svg?style=flat&logo=nltk&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/PyTest-0A9EDC.svg?style=flat&logo=pytest&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Scikit--Learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/-GraphQL-E10098?style=flat&logo=graphql&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/IntelliJ-%231572B6?style=flat&logo=intellijidea&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/PyCharm-%23323330?style=flat&logo=pycharm&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazonwebservices&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/GitHub-181717.svg?style=flat&logo=github&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Github%20Actions-2088FF.svg?style=flat&logo=githubactions&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Vercel-000000.svg?style=flat&logo=vercel&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Slack-4A154B?style=flat&logo=slack&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white"/></a>
-    <a target="_blank"><img src="https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white"/></a>
-  </div>
+  <table>
+    <tr>
+      <td><b>Languages</b></td>
+      <td>
+        <img alt="Python" src="https://img.shields.io/badge/Python-11394b?style=flat&logo=python&logoColor=white"/>
+        <img alt="Java" src="https://img.shields.io/badge/Java-11394b?style=flat&logo=openjdk&logoColor=white"/>
+        <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-11394b?style=flat&logo=javascript&logoColor=white"/>
+        <img alt="Haskell" src="https://img.shields.io/badge/Haskell-11394b?style=flat&logo=haskell&logoColor=white"/>
+        <img alt="HTML5" src="https://img.shields.io/badge/HTML5-11394b?style=flat&logo=html5&logoColor=white"/>
+        <img alt="CSS3" src="https://img.shields.io/badge/CSS3-11394b?style=flat&logo=css&logoColor=white"/>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Web &amp; APIs</b></td>
+      <td>
+        <img alt="React" src="https://img.shields.io/badge/React-11394b?style=flat&logo=react&logoColor=white"/>
+        <img alt="Node.js" src="https://img.shields.io/badge/Node.js-11394b?style=flat&logo=node.js&logoColor=white"/>
+        <img alt="Express" src="https://img.shields.io/badge/Express-11394b?style=flat&logo=express&logoColor=white"/>
+        <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-11394b?style=flat&logo=fastapi&logoColor=white"/>
+        <img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-11394b?style=flat&logo=graphql&logoColor=white"/>
+        <img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-11394b?style=flat&logo=pydantic&logoColor=white"/>
+        <img alt="JWT" src="https://img.shields.io/badge/JWT-11394b?style=flat&logo=jsonwebtokens&logoColor=white"/>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Data &amp; ML</b></td>
+      <td>
+        <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-11394b?style=flat&logo=pytorch&logoColor=white"/>
+        <img alt="Scikit-Learn" src="https://img.shields.io/badge/Scikit--Learn-11394b?style=flat&logo=scikitlearn&logoColor=white"/>
+        <img alt="NumPy" src="https://img.shields.io/badge/NumPy-11394b?style=flat&logo=numpy&logoColor=white"/>
+        <img alt="Pandas" src="https://img.shields.io/badge/Pandas-11394b?style=flat&logo=pandas&logoColor=white"/>
+        <img alt="SciPy" src="https://img.shields.io/badge/SciPy-11394b?style=flat&logo=scipy&logoColor=white"/>
+        <img alt="NLTK" src="https://img.shields.io/badge/NLTK-11394b?style=flat"/>
+        <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11394b?style=flat"/>
+        <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-11394b?style=flat&logo=jupyter&logoColor=white"/>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Cloud &amp; Databases</b></td>
+      <td>
+        <img alt="AWS" src="https://img.shields.io/badge/AWS-11394b?style=flat"/>
+        <img alt="Azure" src="https://img.shields.io/badge/Azure-11394b?style=flat"/>
+        <img alt="Google Cloud" src="https://img.shields.io/badge/Google%20Cloud-11394b?style=flat&logo=googlecloud&logoColor=white"/>
+        <img alt="Vercel" src="https://img.shields.io/badge/Vercel-11394b?style=flat&logo=vercel&logoColor=white"/>
+        <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-11394b?style=flat&logo=postgresql&logoColor=white"/>
+        <img alt="Supabase" src="https://img.shields.io/badge/Supabase-11394b?style=flat&logo=supabase&logoColor=white"/>
+      </td>
+    </tr>
+    <tr>
+      <td><b>DevOps &amp; Tools</b></td>
+      <td>
+        <img alt="Docker" src="https://img.shields.io/badge/Docker-11394b?style=flat&logo=docker&logoColor=white"/>
+        <img alt="Nginx" src="https://img.shields.io/badge/Nginx-11394b?style=flat&logo=nginx&logoColor=white"/>
+        <img alt="GitHub" src="https://img.shields.io/badge/GitHub-11394b?style=flat&logo=github&logoColor=white"/>
+        <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-11394b?style=flat&logo=githubactions&logoColor=white"/>
+        <img alt="PyTest" src="https://img.shields.io/badge/PyTest-11394b?style=flat&logo=pytest&logoColor=white"/>
+        <img alt="Postman" src="https://img.shields.io/badge/Postman-11394b?style=flat&logo=postman&logoColor=white"/>
+        <img alt="IntelliJ" src="https://img.shields.io/badge/IntelliJ-11394b?style=flat&logo=intellijidea&logoColor=white"/>
+        <img alt="PyCharm" src="https://img.shields.io/badge/PyCharm-11394b?style=flat&logo=pycharm&logoColor=white"/>
+      </td>
+    </tr>
+  </table>
 
 #
   
@@ -62,11 +83,12 @@ MEng Computer Science and Software Engineering Student @ the University of Birmi
 <br>
 
 <details>
-  <summary><b>My GitHub Stats</summary>
+  <summary><b>My GitHub Stats</b></summary>
+  <br>
   <p align="center">
-    <a href="https://git.io/streak-stats"><img height="154px" src="https://github-readme-streak-stats-lake-beta.vercel.app?user=InfinityDude007&theme=shadow-blue&hide_border=true" alt="GitHub Streak" /></a>
-    <a href="https://github.com/anuraghazra/github-readme-stats"><img height="180px" src="https://github-readme-stats-zeta-mauve-87.vercel.app/api/top-langs/?username=InfinityDude007&theme=shadow_blue&hide_border=true&include_all_commits=true&layout=donut&count_private=true&langs_count=10"/></a>
-    <a href="https://github.com/InfinityDude007"><img height=255 src="https://github-readme-activity-graph.vercel.app/graph?username=InfinityDude007&bg_color=ffffff00&hide_border=true&color=207598&line=207598&point=11394b&area=true&area_color=207598&border_radius=24.5&title_color=343537&custom_title=Contribution%20Graph&border_radius=20px"/></a> 
+    <img width="58%" src="stats/streak.svg" alt="GitHub contribution streak"/>
+    <img width="41%" src="stats/languages.svg" alt="Most used languages"/>
+    <img width="99.5%" src="stats/activity.svg" alt="Contributions over the last 31 days"/>
   </p>
 
 #

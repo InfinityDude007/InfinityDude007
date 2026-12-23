@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="195" viewBox="0 0 350 195" font-family="'Segoe UI', Ubuntu, sans-serif">
+        <title>Most Used Languages</title>
+        <rect x=".5" y=".5" width="349" height="194" rx="6" fill="none" stroke="#7d8590" stroke-opacity=".35"/>
+        <text x="24" y="36" font-size="15" font-weight="600" fill="#207598">Most Used Languages</text>
+        <clipPath id="bar"><rect x="24" y="56" width="302" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#bar)"><rect x="24.00" y="56" width="110.29" height="10" fill="#3572A5"/><rect x="134.29" y="56" width="106.25" height="10" fill="#f1e05a"/><rect x="240.54" y="56" width="58.88" height="10" fill="#3178c6"/><rect x="299.42" y="56" width="11.86" height="10" fill="#b07219"/><rect x="311.28" y="56" width="10.00" height="10" fill="#663399"/><rect x="321.28" y="56" width="4.72" height="10" fill="#7d8590"/></g>
+  <circle cx="29" cy="96" r="5" fill="#3572A5"/><text x="41" y="100" font-size="13" fill="#7d8590">Python</text><text x="166" y="100" font-size="13" font-weight="600" fill="#7d8590" text-anchor="end">36.5%</text>
+  <circle cx="29" cy="126" r="5" fill="#f1e05a"/><text x="41" y="130" font-size="13" fill="#7d8590">JavaScript</text><text x="166" y="130" font-size="13" font-weight="600" fill="#7d8590" text-anchor="end">35.2%</text>
+  <circle cx="29" cy="156" r="5" fill="#3178c6"/><text x="41" y="160" font-size="13" fill="#7d8590">TypeScript</text><text x="166" y="160" font-size="13" font-weight="600" fill="#7d8590" text-anchor="end">19.5%</text>
+  <circle cx="189" cy="96" r="5" fill="#b07219"/><text x="201" y="100" font-size="13" fill="#7d8590">Java</text><text x="326" y="100" font-size="13" font-weight="600" fill="#7d8590" text-anchor="end">3.9%</text>
+  <circle cx="189" cy="126" r="5" fill="#663399"/><text x="201" y="130" font-size="13" fill="#7d8590">CSS</text><text x="326" y="130" font-size="13" font-weight="600" fill="#7d8590" text-anchor="end">3.3%</text>
+  <circle cx="189" cy="156" r="5" fill="#7d8590"/><text x="201" y="160" font-size="13" fill="#7d8590">Other</text><text x="326" y="160" font-size="13" font-weight="600" fill="#7d8590" text-anchor="end">1.6%</text>
+    </svg>
